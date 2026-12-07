@@ -1,12 +1,12 @@
 module github.com/franchb/sigstore
 
-go 1.23.2
+go 1.24
 
 require (
 	github.com/coreos/go-oidc/v3 v3.12.0
 	github.com/go-jose/go-jose/v4 v4.0.4
 	github.com/go-rod/rod v0.116.2
-	github.com/go-test/deep v1.1.1
+	github.com/go-test/deep v1.1.2
 	github.com/google/go-cmp v0.6.0
 	github.com/google/go-containerregistry v0.20.2
 	github.com/letsencrypt/boulder v0.0.0-20241021211548-844334e04aef
@@ -15,7 +15,7 @@ require (
 	github.com/segmentio/ksuid v1.0.4
 	github.com/skratchdot/open-golang v0.0.0-20200116055534-eef842397966
 	github.com/stretchr/testify v1.9.0
-	github.com/theupdateframework/go-tuf v0.7.0
+	github.com/theupdateframework/go-tuf v0.7.1
 	golang.org/x/crypto v0.28.0
 	golang.org/x/oauth2 v0.23.0
 	golang.org/x/term v0.25.0
